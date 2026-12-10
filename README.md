@@ -102,8 +102,8 @@ programming-ii/
  Learning Reflection
 During the Prelim term, I learned the basic concepts of web development using HTML and CSS. I also gained experience in using Visual Studio Code, Git, and GitHub to create, manage, and upload my projects. I learned how to organize my files and write proper documentation using README.md. These activities helped me improve my programming knowledge and develop my skills as a beginner web developer.
 
- Author
-Ruel L. Depi
+ STUDENT
+Ruel L. Depin
 
 BS Information Technology – First Year
 
