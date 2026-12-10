@@ -1,4 +1,3 @@
-
 # Student Academic Portal
 
 ## Project Description
