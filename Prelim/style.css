@@ -1,0 +1,356 @@
+:root {
+    --ink: #1b2340;
+    --ink-soft: #4a5273;
+    --navy: #1f2a5c;
+    --navy-deep: #151d45;
+    --paper: #f3f5fa;
+    --card: #ffffff;
+    --line: #dde2ee;
+    --accent: #f2a413;
+    --accent-ink: #5a3b00;
+    --ok: #1f7a4d;
+    --ok-bg: #dff3e8;
+    --warn: #9a5a00;
+    --warn-bg: #fdecc8;
+
+    --font: "Figtree", "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+    --radius: 10px;
+    --wrap: 1040px;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: var(--font);
+    font-size: 1rem;
+    line-height: 1.6;
+    color: var(--ink);
+    background: var(--paper);
+}
+
+h1,
+h2,
+h3 {
+    line-height: 1.2;
+    margin: 0;
+    color: var(--navy);
+}
+
+h1 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+h2 {
+    font-size: 1.25rem;
+    font-weight: 700;
+}
+
+h3 {
+    font-size: 1.05rem;
+    font-weight: 600;
+}
+
+p {
+    margin: 0;
+}
+
+a:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 3px;
+}
+
+
+header.myacademicportal {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: var(--navy-deep);
+    border-bottom: 4px solid var(--accent);
+}
+
+header.myacademicportal nav {
+    max-width: var(--wrap);
+    margin: 0 auto;
+    padding: 0 1.25rem;
+}
+
+header.myacademicportal ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem;
+}
+
+header.myacademicportal a {
+    display: block;
+    padding: 0.95rem 1rem;
+    color: #d8def5;
+    text-decoration: none;
+    font-weight: 500;
+    border-bottom: 3px solid transparent;
+    margin-bottom: -4px;
+    transition: color 0.15s, border-color 0.15s;
+}
+
+header.myacademicportal a:hover {
+    color: #fff;
+    border-bottom-color: var(--accent);
+}
+
+
+body>section {
+    max-width: var(--wrap);
+    margin: 2rem auto 0;
+    padding: 0 1.25rem;
+    scroll-margin-top: 4.5rem;
+}
+
+
+.dashboard {
+    margin-top: 2rem;
+}
+
+.my-info {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 1px;
+    background: var(--line);
+    border: 1px solid var(--line);
+    border-left: 6px solid var(--accent);
+    border-radius: var(--radius);
+    overflow: hidden;
+}
+
+.my-info p {
+    background: var(--card);
+    padding: 0.9rem 1.1rem;
+    font-weight: 600;
+    color: var(--navy);
+}
+
+.my-info strong {
+    display: block;
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: var(--ink-soft);
+}
+
+
+section>.academic {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+    gap: 1rem;
+}
+
+
+section>.academic>.academic,
+.enrolled {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-top: 4px solid var(--navy);
+    border-radius: var(--radius);
+    padding: 1rem 1.1rem;
+    text-align: center;
+}
+
+.enrolled h3,
+section>.academic>.academic h3,
+section>.academic>.academic h2 {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--navy);
+}
+
+.enrolled p,
+section>.academic>.academic p {
+    margin-top: 0.25rem;
+    color: var(--ink-soft);
+    font-size: 0.95rem;
+}
+
+
+section>.academic>.academic h2+p {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--navy);
+}
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    overflow: hidden;
+}
+
+th,
+td {
+    padding: 0.75rem 1rem;
+    text-align: left;
+}
+
+th {
+    background: var(--navy);
+    color: #fff;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+td {
+    border-top: 1px solid var(--line);
+}
+
+tr:nth-child(even) td {
+    background: #f8f9fd;
+}
+
+tr:hover td {
+    background: #eef1fb;
+}
+
+
+.subjects th:last-child,
+.subjects td:last-child {
+    text-align: right;
+}
+
+
+section.announce {
+    display: grid;
+    gap: 1rem;
+}
+
+section.announce>h1 {
+    margin-bottom: 0;
+}
+
+div.announce,
+div.announcement {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-left: 6px solid var(--accent);
+    border-radius: var(--radius);
+    padding: 1rem 1.25rem;
+}
+
+div.announce h3,
+div.announcement h3 {
+    margin-bottom: 0.25rem;
+}
+
+div.announce p,
+div.announcement p {
+    color: var(--ink-soft);
+}
+
+
+body>h2 {
+    max-width: var(--wrap);
+    margin: 2rem auto 0.75rem;
+    padding: 0 1.25rem;
+}
+
+.task {
+    max-width: calc(var(--wrap) - 2.5rem);
+    margin: 0 1.25rem;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+}
+
+@media (min-width: 1040px) {
+    .task {
+        margin: 0 auto;
+    }
+}
+
+.task p {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    padding: 0.85rem 1.1rem;
+}
+
+.task p+p {
+    border-top: 1px solid var(--line);
+}
+
+.pending,
+.completed {
+    flex-shrink: 0;
+    padding: 0.15rem 0.7rem;
+    border-radius: 999px;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.pending {
+    background: var(--warn-bg);
+    color: var(--warn);
+}
+
+.completed {
+    background: var(--ok-bg);
+    color: var(--ok);
+}
+
+
+footer {
+    margin-top: 3rem;
+    padding: 1.5rem 1.25rem;
+    background: var(--navy-deep);
+    color: #c4cce8;
+    text-align: center;
+    font-size: 0.9rem;
+}
+
+footer p+p {
+    margin-top: 0.15rem;
+    color: #fff;
+    font-weight: 600;
+}
+
+
+@media (max-width: 600px) {
+    h1 {
+        font-size: 1.3rem;
+    }
+
+    th,
+    td {
+        padding: 0.6rem 0.65rem;
+        font-size: 0.9rem;
+    }
+
+    .task p {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.35rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    * {
+        transition: none !important;
+    }
+}
