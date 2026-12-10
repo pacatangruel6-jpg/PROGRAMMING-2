@@ -1,8 +1,7 @@
-PROGRAMMING ACTIVITY LABORATOY
- PROGRAMMING II
+PROGRAMMING II ACTIVITY LABORATORY
  Weekly Laboratory Activities – Prelim Term
 
- Student Information
+Student Information
 Name:Ruel L. Depin
 - Course:Bachelor of Science in Information Technology
 - github https://github.com/pacatangruel6-jpg/PROGRAMMING-2.git
