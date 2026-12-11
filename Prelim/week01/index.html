@@ -3,198 +3,151 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>STUDENT PORTAL DASHBOARD</title>
+    <title>Student Portal Dashboard</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-        <header class="myacademicportal">
-
-        <nav>
-            <ul>
-
-                <li><a href="#Board">Dashboard</a></li>
-                <li><a href="#Subjects">Subjects</a></li>
-                <li><a href="#Class">Class Schedule</a></li>
-                <li><a href="#Announcements">Announcements</a></li>
-            </ul>
-
-        </nav>
+    <header class="site-header">
+        <div class="header-inner">
+            <h1 class="site-title">My Academic Portal</h1>
+            <nav aria-label="Main navigation">
+                <ul>
+                    <li><a href="#Board">Dashboard</a></li>
+                    <li><a href="#Subjects">Subjects</a></li>
+                    <li><a href="#Class">Class Schedule</a></li>
+                    <li><a href="#Announcements">Announcements</a></li>
+                    <li><a href="#Tasks">Tasks</a></li>
+                </ul>
+            </nav>
+        </div>
     </header>
-    <section class="dashboard" id="Board">
-        <div class="my-info">
-            <p><strong>NAME:</strong>Ruel L. Depin</p>
-            <p><strong>Course:</strong>BS Information technology</p>
-            <p><strong>Level:</strong>First Year</p>
-            <p><strong>Section:</strong>1B</p>
-            <p><strong>Academic:</strong>2026-2027</p>
-            <p><strong>Semester:</strong>Second Semester</p>
 
-        </div>
-    </section>
-    <section>
-        <h1>MY ACADEMIC</h1>
-        <div class="academic">
-            <div class="enrolled">
-                <h3>9</h3>
-                <p>Enrolled Subjects</p>
+    <main>
+        <section class="dashboard" id="Board">
+            <h2>Student information</h2>
+            <dl class="my-info">
+                <div><dt>Name</dt><dd>Ruel L. Depin</dd></div>
+                <div><dt>Course</dt><dd>BS Information Technology</dd></div>
+                <div><dt>Level</dt><dd>First Year</dd></div>
+                <div><dt>Section</dt><dd>1B</dd></div>
+                <div><dt>Academic year</dt><dd>2026-2027</dd></div>
+                <div><dt>Semester</dt><dd>Second Semester</dd></div>
+            </dl>
+        </section>
+
+        <section class="summary">
+            <h2>My academic summary</h2>
+            <div class="stats">
+                <div class="stat">
+                    <p class="stat-number">9</p>
+                    <p class="stat-label">Enrolled subjects</p>
+                </div>
+                <div class="stat">
+                    <p class="stat-number">23.0</p>
+                    <p class="stat-label">Units</p>
+                </div>
+                <div class="stat">
+                    <p class="stat-number">10</p>
+                    <p class="stat-label">Pending activities</p>
+                </div>
+                <div class="stat">
+                    <p class="stat-number">1</p>
+                    <p class="stat-label">Completed activities</p>
+                </div>
             </div>
-            <div class="academic">
-                <h2>Units</h2>
-                <p>23.0</p>
+        </section>
+
+        <section class="subjects" id="Subjects">
+            <h2>Enrolled subjects</h2>
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th scope="col">Instructor</th>
+                            <th scope="col">Description</th>
+                            <th scope="col" class="num">Units</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Jetro Almodal</td><td>Programming II</td><td class="num">3.0</td></tr>
+                        <tr><td>Abrenica J.</td><td>HCI</td><td class="num">3.0</td></tr>
+                        <tr><td>Amit L.</td><td>DM</td><td class="num">3.0</td></tr>
+                        <tr><td>Patecion J.</td><td>Reading and CTS</td><td class="num">3.0</td></tr>
+                        <tr><td>Salasayo J.</td><td>TCW</td><td class="num">3.0</td></tr>
+                        <tr><td>Asoy J.</td><td>RPH</td><td class="num">3.0</td></tr>
+                        <tr><td>Mag Abo C.</td><td>NTS2</td><td class="num">3.0</td></tr>
+                        <tr><td>Abellera C.</td><td>EFA</td><td class="num">2.0</td></tr>
+                        <tr><td>Cafe A.</td><td>CB</td><td class="num">0.0</td></tr>
+                    </tbody>
+                    <tfoot>
+                        <tr><th scope="row" colspan="2">Total units</th><td class="num">23.0</td></tr>
+                    </tfoot>
+                </table>
             </div>
-            <div class="academic">
-                <h3>10</h3>
-                <p>Pending Activities</p>
+        </section>
 
+        <section class="class" id="Class">
+            <h2>Class schedule</h2>
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th scope="col">Subject</th>
+                            <th scope="col">Day</th>
+                            <th scope="col">Time</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Programming II</td><td>TTH</td><td>10:30</td></tr>
+                        <tr><td>HCI</td><td>MW</td><td>2:30</td></tr>
+                        <tr><td>DM</td><td>TTH</td><td>8:30</td></tr>
+                        <tr><td>Reading and CTS</td><td>MW</td><td>5:30</td></tr>
+                        <tr><td>TCW</td><td>TTH</td><td>7:30</td></tr>
+                        <tr><td>RPH</td><td>TTH</td><td>2:30</td></tr>
+                        <tr><td>NTS2</td><td>Sunday</td><td>6:30</td></tr>
+                        <tr><td>EFA</td><td>Friday</td><td>10:30</td></tr>
+                        <tr><td>CB</td><td>MW</td><td>10:30</td></tr>
+                    </tbody>
+                </table>
             </div>
-            <div class="academic">
-                <h3>1</h3>
-                <p>Completed Activities</p>
+        </section>
+
+        <section class="announce" id="Announcements">
+            <h2>Announcements</h2>
+            <div class="announcement-list">
+                <article class="announcement">
+                    <h3>Laboratory submission</h3>
+                    <p>Submit your Programming II activity through GitHub.</p>
+                </article>
+                <article class="announcement">
+                    <h3>Class schedule update</h3>
+                    <p>Please check your updated weekly class schedule.</p>
+                </article>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <section class="subjects" id="Subjects">
-        <h1>ENROLLED SUBJECT</h1>
-        <table>
-            <tr>
-                <th>INSTRUCTOR</th>
-                <th>DESCRIPTION</th>
-                <th>UNITS</th>
-            </tr>
+        <section class="tasks" id="Tasks">
+            <h2>Academic task reminders</h2>
+            <ul class="task">
+                <li>
+                    <span>Programming II activity</span>
+                    <span class="status pending">Pending</span>
+                </li>
+                <li>
+                    <span>Mathematics assignment</span>
+                    <span class="status completed">Completed</span>
+                </li>
+                <li>
+                    <span>Reading assignment</span>
+                    <span class="status pending">Pending</span>
+                </li>
+            </ul>
+        </section>
+    </main>
 
-            <tr>
-                <td>JETRO ALMODAL</td>
-                <td>PROGRAMMING II</td>
-                <td>3.0</td>
-            </tr>
-
-            <tr>
-                <td>ABRENICA J.</td>
-                <td>HCI</td>
-                <td>3.0</td>
-            </tr>
-
-            <tr>
-                <td>AMIT L.</td>
-                <td>DM</td>
-                <td>3.0</td>
-            </tr>
-
-            <tr>
-                <td>PATECION J.</td>
-                <td>READING AND CTS</td>
-                <td>3.0</td>
-            </tr>
-
-            <tr>
-                <td>SALASAYO J.</td>
-                <td>TCW</td>
-                <td>3.0</td>
-            </tr>
-            <tr>
-                <td>ASOY J.</td>
-                <td>RPH</td>
-                <td>3.0</td>
-            </tr>
-            <tr>
-                <td>MAG ABO C.</td>
-                <td>NTS2</td>
-                <td>3.0</td>
-            </tr>
-            <tr>
-                <td>ABELLERA C.</td>
-                <td>EFA</td>
-                <td>2.0</td>
-            </tr>
-            <tr>
-                <td>CAFE A.</td>
-                <td>CB</td>
-                <td>0.0</td>
-            </tr>
-        </table>
-
-    </section>
-    <section class="class" id="Class">
-        <h1>CLASS SCHEDULE</h1>
-        <table>
-            <tr>
-                <th>SUBJECT</th>
-                <th>DAY</th>
-                <th>TIME</th>
-            </tr>
-
-            <tr>
-                <td>PROGRAMMING II</td>
-                <td>TTH</td>
-                <td>10:30</td>
-            </tr>
-            <tr>
-                <td>HCI</td>
-                <td>MW</td>
-                <td>2:30</td>
-            </tr>
-            <tr>
-                <td>DM</td>
-                <td>TTH</td>
-                <td>8:30</td>
-            </tr>
-            <tr>
-                <td>READING AND CTS</td>
-                <td>MW</td>
-                <td>5:30</td>
-            </tr>
-            <tr>
-                <td>TCW</td>
-                <td>TTH</td>
-                <td>7:30</td>
-            </tr>
-            <tr>
-                <td>RPH</td>
-                <td>TTH</td>
-                <td>2:30</td>
-            </tr>
-            <tr>
-                <td>NST</td>
-                <td>SUNDAY</td>
-                <td>6:30</td>
-            </tr>
-            <tr>
-                <td>EFA</td>
-                <td>FRIDAY</td>
-                <td>10:30</td>
-            </tr>
-            <tr>
-                <td>CB</td>
-                <td>MW</td>
-                <td>10:30</td>
-            </tr>
-        </table>
-    </section>
-    <section class="announce" id="Announcements">
-        <h1>ANNOUNCEMENTS</h1>
-        <div class="announce">
-            <h3>Laboratory Submission</h3>
-            <p>Submit your Programming II activity through GitHub.</p>
-        </div>
-
-        <div class="announcement">
-            <h3>Class Schedule Update</h3>
-            <p>Please check your updated weekly class schedule.</p>
-        </div>
-    </section>
-    <h2>Academic Task Reminders</h2>
-
-    <div class="task">
-        <p>Programming II Activity — <span class="pending">Pending</span></p>
-        <p>Mathematics Assignment — <span class="completed">Completed</span></p>
-        <p>Reading Assignment — <span class="pending">Pending</span></p>
-    </div>
-    </section>
-    <footer>
+    <footer class="site-footer">
         <p>Programming II | Academic Year 2026-2027</p>
-        <p>Developed by RUEL L. DEPIN</p>
+        <p>Developed by Ruel L. Depin</p>
     </footer>
-
 </body>
 </html>

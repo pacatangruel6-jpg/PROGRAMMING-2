@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A responsive Student Academic Dashboard for Programming II.">
+  <title>Student Academic Dashboard | Programming II</title>
+
+  <!-- Bootstrap 5.3.8 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="topbar container-fluid d-flex flex-column flex-lg-row align-items-center justify-content-between gap-3 py-3 px-3 px-md-4">
+
+  <!-- Brand -->
+  <a class="brand text-decoration-none" href="#dashboard" aria-label="Student Academic Dashboard home">
+    <span class="brand-icon">SP</span>
+    <span>Student<span class="brand-light">Portal</span></span>
+  </a>
+
+  <!-- Navigation -->
+  <nav class="main-nav nav flex-wrap justify-content-center gap-2" aria-label="Main navigation">
+    <a class="nav-link active" href="#dashboard" aria-current="page">Dashboard</a>
+    <a class="nav-link" href="#subjects">Subjects</a>
+    <a class="nav-link" href="#schedule">Class Schedule</a>
+    <a class="nav-link" href="#announcements">Announcements</a>
+    <a class="nav-link" href="#tasks">Tasks</a>
+  </nav>
+
+  <!-- Student Profile -->
+  <div class="profile d-flex align-items-center gap-2">
+    <div class="avatar" aria-hidden="true">RD</div>
+    <div>
+      <strong>Ruel L. Depin</strong>
+      <span>BSIT · First Year</span>
+    </div>
+  </div>
+
+</header>
+
+<main class="container-fluid px-3 px-md-4 px-lg-5 py-4" id="dashboard">
+
+  <section class="welcome">
+    <div>
+      <p class="eyebrow">FRIDAY, DECEMBER 11, 2026</p>
+      <h1>Good day, Ruel! <span aria-hidden="true">👋</span></h1>
+      <p class="muted">Here is your academic overview for the current semester.</p>
+    </div>
+    <div class="d-flex flex-wrap gap-2">
+      <a class="btn btn-primary rounded-pill px-4 py-2 shadow-sm" href="#schedule">View class schedule →</a>
+      <a class="btn btn-outline-primary rounded-pill px-4 py-2" href="#subjects">View subjects</a>
+    </div>
+  </section>
+
+  <!-- Student information -->
+  <section class="student-panel panel p-3 p-md-4 mb-4" aria-labelledby="student-heading">
+
+    <div class="section-heading d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-2 mb-3">
+      <div>
+        <p class="eyebrow">STUDENT PROFILE</p>
+        <h2 id="student-heading">Student Information</h2>
+      </div>
+      <span class="status-pill">Currently Enrolled</span>
+    </div>
+
+    <div class="row g-4 align-items-center">
+
+      <div class="col-12 col-lg-3 text-center">
+        <div class="rounded-circle bg-primary text-white d-flex align-items-center justify-content-center fw-bold mx-auto"
+             style="width: 110px; height: 110px; font-size: 32px;">
+          RD
+        </div>
+        <h3 class="h5 mt-3 mb-1 fw-bold">Ruel L. Depin</h3>
+        <p class="text-muted mb-0">BSIT · First Year</p>
+      </div>
+
+      <div class="col-12 col-lg-9">
+        <div class="row g-3">
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <span>Student Name</span>
+            <strong>Ruel L. Depin</strong>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <span>Course</span>
+            <strong>BS Information Technology</strong>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <span>Year Level</span>
+            <strong>First Year</strong>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <span>Section</span>
+            <strong>1B</strong>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <span>Academic Year</span>
+            <strong>2026–2027</strong>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <span>Semester</span>
+            <strong>Second Semester</strong>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Academic overview -->
+  <section class="row g-3 mb-4" aria-label="Academic overview">
+
+    <article class="col-12 col-md-6 col-lg-3">
+      <div class="summary-card h-100">
+        <div class="summary-top">
+          <span class="summary-icon purple">▤</span>
+          <span class="trend">This semester</span>
+        </div>
+        <p class="summary-label">Total Enrolled Subjects</p>
+        <p class="summary-value">9</p>
+      </div>
+    </article>
+
+    <article class="col-12 col-md-6 col-lg-3">
+      <div class="summary-card h-100">
+        <div class="summary-top">
+          <span class="summary-icon blue">✦</span>
+          <span class="trend">Academic load</span>
+        </div>
+        <p class="summary-label">Total Academic Units</p>
+        <p class="summary-value">23 <span>units</span></p>
+      </div>
+    </article>
+
+    <article class="col-12 col-md-6 col-lg-3">
+      <div class="summary-card h-100">
+        <div class="summary-top">
+          <span class="summary-icon orange">◷</span>
+          <span class="trend">Needs attention</span>
+        </div>
+        <p class="summary-label">Pending Activities</p>
+        <p class="summary-value">10</p>
+      </div>
+    </article>
+
+    <article class="col-12 col-md-6 col-lg-3">
+      <div class="summary-card h-100">
+        <div class="summary-top">
+          <span class="summary-icon green">✓</span>
+          <span class="trend">Well done</span>
+        </div>
+        <p class="summary-label">Completed Activities</p>
+        <p class="summary-value">1</p>
+      </div>
+    </article>
+
+  </section>
+
+  <div class="row g-4">
+
+    <div class="col-12 col-lg-8">
+
+      <section class="panel" id="subjects">
+        <div class="panel-heading">
+          <div>
+            <p class="eyebrow">SECOND SEMESTER</p>
+            <h2>Enrolled Subjects</h2>
+            <p class="muted">Your subjects and assigned instructors</p>
+          </div>
+          <span class="count-label">9 subjects</span>
+        </div>
+        <div class="table-responsive table-wrap">
+          <table class="table align-middle">
+            <thead>
+              <tr><th scope="col">Instructor</th><th scope="col">Subject Description</th><th scope="col">Units</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Jetro Almodal</td><td>Programming II</td><td>3.0</td></tr>
+              <tr><td>Abrenica J.</td><td>HCI</td><td>3.0</td></tr>
+              <tr><td>Amit L.</td><td>DM</td><td>3.0</td></tr>
+              <tr><td>Patecion J.</td><td>Reading and CTS</td><td>3.0</td></tr>
+              <tr><td>Salasayo J.</td><td>TCW</td><td>3.0</td></tr>
+              <tr><td>Asoy J.</td><td>RPH</td><td>3.0</td></tr>
+              <tr><td>Mag Abo C.</td><td>NTS2</td><td>3.0</td></tr>
+              <tr><td>Abellera C.</td><td>EFA</td><td>2.0</td></tr>
+              <tr><td>Cafe A.</td><td>CB</td><td>0.0</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="panel" id="schedule">
+        <div class="panel-heading">
+          <div>
+            <p class="eyebrow">WEEKLY OVERVIEW</p>
+            <h2>Weekly Class Schedule</h2>
+            <p class="muted">Your class meetings for the week</p>
+          </div>
+        </div>
+        <div class="table-responsive table-wrap">
+          <table class="table align-middle">
+            <thead>
+              <tr><th scope="col">Subject</th><th scope="col">Day</th><th scope="col">Time</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Programming II</td><td>Tue &amp; Thu</td><td>10:30 AM</td></tr>
+              <tr><td>HCI</td><td>Mon &amp; Wed</td><td>2:30 PM</td></tr>
+              <tr><td>DM</td><td>Tue &amp; Thu</td><td>8:30 PM</td></tr>
+              <tr><td>Reading and CTS</td><td>Mon &amp; Wed</td><td>5:30 PM</td></tr>
+              <tr><td>TCW</td><td>Tue &amp; Thu</td><td>7:30 AM</td></tr>
+              <tr><td>RPH</td><td>Tue &amp; Thu</td><td>2:30 PM</td></tr>
+              <tr><td>NTS2</td><td>Sunday</td><td>6:30 AM</td></tr>
+              <tr><td>EFA</td><td>Friday</td><td>10:30 AM</td></tr>
+              <tr><td>CB</td><td>Mon &amp; Wed</td><td>10:30 AM</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+    </div>
+
+    <aside class="col-12 col-lg-4">
+
+      <section class="panel" id="announcements">
+        <div class="panel-heading">
+          <div>
+            <p class="eyebrow">CAMPUS UPDATES</p>
+            <h2>Announcements</h2>
+          </div>
+          <span class="notice-dot" role="img" aria-label="New announcements"></span>
+        </div>
+        <article class="announcement">
+          <span class="announcement-tag blue-tag">LABORATORY</span>
+          <h3>Laboratory Submission</h3>
+          <p>Submit your Programming II activity through GitHub.</p>
+        </article>
+        <article class="announcement">
+          <span class="announcement-tag green-tag">CLASS UPDATE</span>
+          <h3>Class Schedule Update</h3>
+          <p>Please check your updated weekly class schedule.</p>
+        </article>
+      </section>
+
+      <section class="panel" id="tasks">
+        <div class="panel-heading">
+          <div>
+            <p class="eyebrow">STAY ON TRACK</p>
+            <h2>Academic Task Reminders</h2>
+            <p class="muted">Your current activity checklist</p>
+          </div>
+        </div>
+        <ul class="task-list">
+          <li>
+            <span class="task-status pending">Pending</span>
+            <div><strong>Programming II Activity</strong><small>Submit through GitHub</small></div>
+          </li>
+          <li>
+            <span class="task-status completed">Completed</span>
+            <div><strong>Mathematics Assignment</strong><small>Submitted</small></div>
+          </li>
+          <li>
+            <span class="task-status pending">Pending</span>
+            <div><strong>Reading Assignment</strong><small>Not yet submitted</small></div>
+          </li>
+        </ul>
+      </section>
+
+    </aside>
+  </div>
+
+</main>
+
+<footer>
+  Programming II
+  <span>•</span> Academic Year 2026–2027
+  <span>•</span> Developed by Ruel L. Depin
+  <span>•</span> BSIT 1B
+</footer>
+
+<!-- Bootstrap 5.3.8 JavaScript Bundle -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
